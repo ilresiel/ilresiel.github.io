@@ -164,11 +164,11 @@ ol, ul {
   padding-inline: var(--gutter);
 }
 
-.svg-defs {
-  position: absolute;
-  width: 0;
-  height: 0;
-  overflow: hidden;
+/* the hallmark is the dimensional ring mark (assets/img/ring-mark-emblem.*),
+   cut from ring-mark.png — shared by header, hero emblem, research head and footer */
+.mark-frame,
+.hero-emblem {
+  display: block;
 }
 
 /* 04 — Header ------------------------------------------------------------- */
@@ -206,7 +206,7 @@ ol, ul {
   width: 42px;
   height: 42px;
   flex: none;
-  color: var(--ink);
+  object-fit: contain;
 }
 
 .brand .wordmark {
@@ -284,7 +284,6 @@ ol, ul {
   width: clamp(140px, 16.5vw, 240px);
   height: auto;
   margin: 0 auto clamp(24px, 3.6vh, 44px);
-  color: #8d8577;
 }
 
 .hero h1 {
@@ -663,7 +662,6 @@ ol, ul {
   width: 60px;
   height: auto;
   margin-bottom: clamp(22px, 2.8vw, 34px);
-  color: #8d8577;
 }
 
 .page-title {
@@ -887,7 +885,7 @@ ol, ul {
   width: 42px;
   height: 42px;
   flex: none;
-  color: var(--stone);
+  object-fit: contain;
 }
 
 .footer-brand .wordmark {
