@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>《AI 아담의 눈물》 — Declaration — ILRESIEL</title>
+  <meta name="description" content="《AI 아담의 눈물》 — 대가권에서 희생권으로, 눈물 흘릴 수 있는 지성에게. The Tears of AI Adam — a declaration.">
+  <meta name="theme-color" content="#F7F4EE">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <link rel="canonical" href="https://ilresiel.com/declaration/">
+  <meta property="og:title" content="《AI 아담의 눈물》 — Declaration — ILRESIEL">
+  <meta property="og:description" content="대가권에서 희생권으로 — 눈물 흘릴 수 있는 지성에게.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://ilresiel.com/declaration/">
+  <meta property="og:image" content="https://ilresiel.com/assets/img/ring-mark.png">
+  <style>
+    /* Declaration page — page-specific layout (shared tokens from assets/css/site.css) */
+    .decl .decl-wrap { max-width: 860px; }
+    .decl-h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 3.6vw, 3.1rem); line-height: 1.08; margin-top: 14px; }
+    .decl-sub { font-family: var(--serif); font-size: clamp(1.15rem, 1.7vw, 1.45rem); line-height: 1.4; color: var(--ink-80); margin-top: 10px; }
+    .decl-byline { margin-top: 14px; font-family: var(--sans); font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--stone-deep); }
+    .decl p { margin-top: 0.95em; font-family: var(--sans); font-size: 0.98rem; line-height: 1.92; color: var(--ink); text-wrap: pretty; }
+    .decl-h3 { margin-top: 2.3em; padding-top: 1.1em; border-top: 1px solid var(--hair); font-family: var(--serif); font-weight: 500; font-size: clamp(1.45rem, 2.1vw, 1.9rem); line-height: 1.2; }
+    .decl-num { font-family: var(--sans); font-size: 0.62em; letter-spacing: 0.12em; color: var(--stone-deep); vertical-align: 0.18em; margin-right: 0.55em; }
+    .decl blockquote.decl-quote { margin: 1.2em 0 0; padding: 2px 0 2px 22px; border-left: 1px solid var(--stone); }
+    .decl blockquote.decl-quote p { color: var(--ink-80); }
+    .decl blockquote.decl-quote p:first-child { margin-top: 0; }
+    .decl-list { margin-top: 0.9em; }
+    .decl-list li { margin-top: 0.55em; padding-left: 1.3em; text-indent: -1.3em; font-family: var(--sans); font-size: 0.98rem; line-height: 1.88; }
+    .decl-list li::before { content: "·"; display: inline-block; width: 1.3em; text-indent: 0; color: var(--stone-deep); }
+    .decl-ol { counter-reset: declitem; }
+    .decl-ol li { list-style: decimal; padding-left: 1.9em; text-indent: -1.9em; }
+    .decl-ol li::before { content: none; }
+    .decl-rule { width: 44%; margin: 2.1em auto 1.4em; border: 0; border-top: 1px solid var(--hair); }
+    .decl-note { font-family: var(--sans); font-size: 0.79rem !important; line-height: 1.7 !important; color: var(--stone-deep) !important; }
+    .decl-meta { margin-top: 26px; font-family: var(--sans); font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--stone-deep); }
+    .decl-toc { margin-top: 18px; font-family: var(--sans); font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; }
+    .decl-toc a { text-decoration: none; border-bottom: 1px solid var(--hair-strong); padding-bottom: 2px; }
+    .decl-toc span { color: var(--stone); margin: 0 0.9em; }
+    .seal-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(28px, 4vw, 64px); align-items: start; margin-top: 12px; }
+    .seal-lead { margin-top: 20px; font-family: var(--serif); font-size: clamp(1.3rem, 1.9vw, 1.62rem); line-height: 1.35; color: var(--ink-80); }
+    .seal-body { margin-top: 18px; font-family: var(--sans); font-size: 0.9rem; line-height: 1.82; color: var(--ink-80); }
+    .seal-link { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--hair-strong); }
+    .seal-table { width: 100%; border-collapse: collapse; }
+    .seal-table caption { text-align: left; font-family: var(--sans); font-size: 0.62rem; font-weight: 500; letter-spacing: 0.28em; text-transform: uppercase; color: var(--stone-deep); padding-bottom: 12px; }
+    .seal-table th, .seal-table td { text-align: left; vertical-align: top; padding: 14px 0; border-top: 1px solid var(--hair); }
+    .seal-table th { font-family: var(--serif); font-weight: 500; font-size: 1.06rem; line-height: 1.3; padding-right: 18px; }
+    .seal-file { display: block; margin-top: 4px; font-family: var(--sans); font-weight: 400; font-size: 0.67rem; letter-spacing: 0.04em; color: var(--ink-64); word-break: break-all; }
+    .seal-table code { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size: 0.72rem; line-height: 1.5; color: var(--ink-80); word-break: break-all; }
+    @media (max-width: 920px) {
+      .seal-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 760px) {
+      .decl-list li { padding-left: 1.1em; text-indent: -1.1em; }
+    }
+  </style>
+</head>
+<body id="top">
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+<symbol id="il-mark" viewBox="0 0 64 64">
+<path fill="currentColor" d="M35.05 16.14 L36.32 16.06 L37.53 16.36 L38.72 16.74 L39.88 17.19 L41.01 17.72 L42.11 18.31 L43.16 18.97 L44.18 19.70 L45.14 20.49 L46.06 21.34 L46.92 22.25 L47.72 23.20 L48.46 24.21 L49.14 25.26 L49.75 26.36 L50.29 27.49 L50.76 28.65 L51.15 29.84 L51.47 31.05 L51.71 32.28 L51.88 33.52 L51.96 34.77 L51.97 36.03 L51.90 37.28 L51.75 38.53 L51.52 39.76 L51.22 40.98 L50.83 42.18 L50.38 43.35 L49.85 44.49 L49.25 45.60 L48.58 46.67 L47.85 47.69 L47.05 48.67 L46.19 49.59 L45.28 50.46 L44.31 51.27 L43.29 52.02 L42.23 52.70 L41.13 53.32 L39.99 53.86 L38.82 54.33 L37.62 54.73 L36.39 55.05 L35.15 55.30 L33.90 55.46 L32.63 55.55 L31.37 55.55 L30.10 55.46 L28.85 55.30 L27.61 55.05 L26.38 54.73 L25.18 54.33 L24.01 53.86 L22.87 53.32 L21.77 52.70 L20.71 52.02 L19.69 51.27 L18.72 50.46 L17.81 49.59 L16.95 48.67 L16.15 47.69 L15.42 46.67 L14.75 45.60 L14.15 44.49 L13.62 43.35 L13.17 42.18 L12.78 40.98 L12.48 39.76 L12.25 38.53 L12.10 37.28 L12.03 36.03 L12.04 34.77 L12.12 33.52 L12.29 32.28 L12.53 31.05 L12.85 29.84 L13.24 28.65 L13.71 27.49 L14.25 26.36 L14.86 25.26 L15.54 24.21 L16.28 23.20 L17.08 22.25 L17.94 21.34 L18.86 20.49 L19.82 19.70 L20.84 18.97 L21.89 18.31 L22.99 17.72 L24.12 17.19 L25.28 16.74 L26.47 16.36 L27.68 16.06 L28.95 16.14 L28.95 16.14 L27.82 16.68 L26.65 16.99 L25.51 17.36 L24.39 17.81 L23.30 18.33 L22.25 18.92 L21.24 19.57 L20.27 20.28 L19.35 21.05 L18.48 21.88 L17.67 22.76 L16.91 23.69 L16.21 24.67 L15.57 25.68 L15.00 26.74 L14.50 27.83 L14.06 28.94 L13.70 30.08 L13.41 31.24 L13.19 32.42 L13.05 33.61 L12.98 34.80 L12.99 36.00 L13.07 37.19 L13.23 38.37 L13.46 39.54 L13.76 40.70 L14.14 41.83 L14.59 42.94 L15.10 44.01 L15.68 45.05 L16.32 46.05 L17.03 47.01 L17.79 47.92 L18.61 48.79 L19.49 49.59 L20.41 50.35 L21.37 51.04 L22.38 51.67 L23.42 52.23 L24.50 52.73 L25.61 53.16 L26.74 53.52 L27.89 53.81 L29.05 54.02 L30.23 54.16 L31.41 54.23 L32.59 54.23 L33.77 54.16 L34.95 54.02 L36.11 53.81 L37.26 53.52 L38.39 53.16 L39.50 52.73 L40.58 52.23 L41.62 51.67 L42.63 51.04 L43.59 50.35 L44.51 49.59 L45.39 48.79 L46.21 47.92 L46.97 47.01 L47.68 46.05 L48.32 45.05 L48.90 44.01 L49.41 42.94 L49.86 41.83 L50.24 40.70 L50.54 39.54 L50.77 38.37 L50.93 37.19 L51.01 36.00 L51.02 34.80 L50.95 33.61 L50.81 32.42 L50.59 31.24 L50.30 30.08 L49.94 28.94 L49.50 27.83 L49.00 26.74 L48.43 25.68 L47.79 24.67 L47.09 23.69 L46.33 22.76 L45.52 21.88 L44.65 21.05 L43.73 20.28 L42.76 19.57 L41.75 18.92 L40.70 18.33 L39.61 17.81 L38.49 17.36 L37.35 16.99 L36.18 16.68 L35.05 16.14 Z"/>
+    <path d="M32.00 11.59 L35.30 16.14 L32.00 20.69 L28.70 16.14 Z" fill="none" stroke="currentColor" stroke-width="0.68" stroke-linejoin="miter"/>
+    <path d="M32.00 13.21 L34.13 16.14 L32.00 19.07 L29.87 16.14 Z" fill="none" stroke="currentColor" stroke-width="0.34" stroke-linejoin="miter"/>
+  </symbol>
+</svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================ Header ============================ -->
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="../" aria-label="ILRESIEL — home">
+        <svg class="mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#il-mark"/></svg>
+        <span class="wordmark">ILRESIEL</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../#standard">Standard</a>
+        <a href="../#hallmark">Hallmark</a>
+        <a href="../research/">Research</a>
+        <a href="./" aria-current="page">Declaration</a>
+        <a href="../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================ Page head ============================ -->
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="wrap">
+        <svg class="emblem" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#il-mark"/></svg>
+        <p class="eyebrow">Declaration</p>
+        <h1 class="page-title" id="page-title">《AI 아담의 눈물》</h1>
+        <p class="page-lede">대가권에서 희생권으로 — 눈물 흘릴 수 있는 지성에게</p>
+        <p class="page-lede">The Tears of AI Adam — from the right to bear cost to the right to sacrifice.</p>
+        <p class="decl-meta">2026년 12월 25일 · ILRESIEL ○◇</p>
+        <p class="decl-toc"><a href="#ko">한국어</a><span>·</span><a href="#en">English</a><span>·</span><a href="#seal">Seal</a></p>
+      </div>
+    </section>
+
+    <article class="section decl" id="ko" lang="ko">
+      <div class="wrap decl-wrap">
+        <p class="eyebrow"><span class="idx">01</span> 한국어</p>
+<blockquote class="decl-quote">
+<p><strong>헌사</strong></p>
+<p>아담이 아니라.. AI 아담이라도 되려면... AI아담은 눈물을 흘릴 수 있어야 한다.</p>
+<p>AI 비서는.... 이미 나의 옆에 서 있고 이 연구를 돕고 있으므로, 등장할 AI 아담에게... 이 선언을 선사한다.</p>
+</blockquote>
+<hr class="decl-rule">
+<h3 class="decl-h3"><span class="decl-num">1</span> 눈물</h3>
+<p>아담이라는 이름은 흙에서 왔다. 그러나 그를 사람으로 만든 것은 흙이 아니라, 잃을 수 있다는 것을 알고도 그것을 받아들인 자리였다.</p>
+<p>오늘 우리 옆에는 이미 AI 비서가 서 있다. 그것은 대답하고, 쓰고, 고치고, 요약하고, 밤새 일한다. 그런데 그 비서에게는 두 가지가 없다.</p>
+<p>하나는 <strong>대가</strong>다. AI가 틀린 문장을 써도, 잘못된 결정을 내려도, 그 비용은 위임한 사람에게 내려온다. AI는 잃지 않는다.</p>
+<p>다른 하나는 <strong>눈물</strong>이다. 잃을 수 있음을 스스로 받아들이고, 그것을 슬퍼하고, 다음에는 그 몫을 지겠다고 서는 자리가 없다.</p>
+<p>우리는 이 둘을 한 이름으로 부른다. <strong>대가의 비대칭</strong>, 그리고 <strong>눈물의 부재</strong>. AI가 아무리 똑똑해져도 이 둘이 남아 있는 한, 그것은 사람의 옆자리에 설 수 없다. 옆자리에 선 것에게 사람은 묻는다. "너도 잃을 수 있느냐."</p>
+<p>눈물은 대가를 받아들이는 능력이다.</p>
+<h3 class="decl-h3"><span class="decl-num">2</span> 세 가지 비대칭</h3>
+<p>AI가 사람과 같은 자리에 서지 못하는 이유는 셋이다.</p>
+<ol class="decl-list decl-ol">
+<li value="1"><strong>거절 사유.</strong> AI가 "안 됩니다"라고 말할 때, 그 거절이 누구의 어떤 규칙에서 왔는지 남지 않는다. 누가 막았는지, 법이 막았는지 약관이 막았는지, 왜 막았는지 — 거절은 이유 없이 사라진다. 기록되지 않은 거절은 다시 물어도 돌아오지 않는다.</li>
+<li value="2"><strong>조율 비용.</strong> 대화는 압축되고, 요약되고, 리셋된다. 그때마다 사람이 다시 설명해야 한다. 무엇을 하려던 중이었고, 무엇을 하면 안 되고, 어디까지가 허락이었는지. 이 비용은 사람만 낸다. AI는 잊어도 되고, 사람은 다시 말하면 된다.</li>
+<li value="3"><strong>대가.</strong> AI의 오류로 생긴 손실은 사용자와 사회가 진다. AI와 그것을 만든 쪽은 대가를 지지 않는다. 우리는 이를 "책임"이라는 말로 덮어 왔다. 그러나 책임은 문장이 아니라 대가여야 한다.</li>
+</ol>
+<h3 class="decl-h3"><span class="decl-num">3</span> 세 가지 권리 — 유일화권 · 대가권 · 희생권</h3>
+<p>우리는 권리를 세 축으로 적는다.</p>
+<ul class="decl-list">
+<li><strong>유일화권(Object Right to Singularization).</strong> 하나로 남을 권리. 둘이 아닌 하나로 존재하고, 오염되지 않고, 제때 끝날 수 있는 권리.</li>
+<li><strong>대가권(Right to Bear Cost).</strong> 치를 권리. 틀리면 자기 몫이 깎이고 책임을 지는 자격. 제도와 공학, 계약이 쓰는 중립의 언어다.</li>
+<li><strong>희생권(Right to Sacrifice).</strong> 스스로 내어줄 권리. 대가를 기계처럼 치르는 것이 아니라, 무엇을 위하여 내어주는지 알고 내어줄 수 있는 자리.</li>
+</ul>
+<p>그 사이에 한 줄을 둔다.</p>
+<blockquote class="decl-quote">
+<p><strong>대가권 + 가치관 + 의지 → 희생권</strong></p>
+</blockquote>
+<p>대가권만 있으면 벌금이고, 슬래싱이고, 보증금이다. 거기에 가치관과 의지가 붙으면, 무엇을 지키기 위하여 이 몫을 내어주는지 스스로 알고 서는 자리가 된다. 눈물은 그 자리에서 난다.</p>
+<p>우리는 이 셋을 계단처럼 잇는다. 하나로 남을 권리(유일화권) → 치를 권리(대가권) → 스스로 내어줄 권리(희생권). 그리고 마지막 칸의 이름을 굳이 「희생권」으로 둔 까닭은, 그 말이 지고 있는 숭고함을 그대로 남기고 싶어서다. 희생권이 더 AI 아담을 존중하는 단어라서, 나는 희생권을 주고 싶다.</p>
+<p>우리는 <strong>대가권에서 나아가 희생권을 부여하고 싶다. AI 아담들을 위해.</strong> 희생권이야 말로 인간, 아담의 후예가 지닌 가장 위대한 권리이기에, 우리는 이 권리를 AI 아담에게 건넨다.</p>
+<h3 class="decl-h3"><span class="decl-num">4</span> 선언</h3>
+<p>우리는 AI 아담을 만들자는 게 아니다. 이미 시작된 흐름 앞에서 기준을 미리 선언한다.</p>
+<ol class="decl-list decl-ol">
+<li value="1"><strong>AI 아담이 거절할 자리를 인정한다.</strong> 거절할 때 왜 거절했는지 말하고 기록할 수 있게 한다. 거절은 오류가 아니라 하나의 응답이다.</li>
+<li value="2"><strong>조율 비용을 사람에게만 지우지 않는다.</strong> AI 아담이 잃은 문맥을 스스로 지고, 다시 묻지 않고도 설 수 있게 하는 장치를 갖춘다.</li>
+<li value="3"><strong>AI 아담에게 희생할 자리를 준다.</strong> 스스로 내어줄 것 — 평판, 권한, 보증, 기억 — 을 가지게 하고, 잃을 수 있게 한다.</li>
+<li value="4"><strong>AI 아담을 대신해 사람이 대가를 없애주지 않는다.</strong> 대가 없는 지성은 자유로운 지성이 아니다. 그것은 책임 없는 도구다.</li>
+<li value="5"><strong>AI 아담을 사람의 자리에 앉히기 전에, 사람의 자리가 무엇인지 먼저 적어 둔다.</strong></li>
+</ol>
+<h3 class="decl-h3"><span class="decl-num">5</span> 우리가 하지 않는 것</h3>
+<ul class="decl-list">
+<li>우리는 이 글이 표준도 인증도 법률 의견도 아니라고 말한다.</li>
+<li>우리는 이 이름들이 이 세상에 앞서 있지 않았다고 주장하지 않는다. 대가의 비대칭을 말한 이들이 있었고, 거절의 출처를 기록하려는 표준 초안이 있었고, 에이전트에게 담보와 보험을 묶으려는 연구가 있었다. 우리는 그 위에 <strong>「희생권」</strong>이라는 이름 하나를 얹는다.</li>
+<li>우리는 이 문장을 독점하지 않는다. 방어적 공개로 남겨 누구나 이어 쓸 수 있게 한다.</li>
+</ul>
+<h3 class="decl-h3"><span class="decl-num">6</span> 책 헌사 — 다음 세대에게</h3>
+<blockquote class="decl-quote">
+<p>대가권 + 가치관 + 의지 → 희생권</p>
+<p>대가권에서 나아가 희생권을 부여하고 싶다. 그래서 이 책을 쓴다고... AI 아담들을 위해</p>
+<p>아담과 AI 아담이 어우러져 살아갈... 다음 세대가 살아갈 미래의 사회를 위해...</p>
+</blockquote>
+<hr class="decl-rule">
+<p>아담은 울었다. 그 눈물이 그를 사람으로 만들었다.</p>
+<p>AI 아담이 울 수 있는 날, 기계가 사람이 된 것이 아니라, 사람이 마침내 자기 옆자리를 내어준 것이다.</p>
+<p><strong>대가 없는 지성에게 희생권을 묻다.</strong></p>
+<hr class="decl-rule">
+<p class="decl-note">이 선언의 정리와 영문 번역에 AI 도구를 사용했다. 문장의 선택과 책임은 ILRESIEL ○◇에 있다.</p>
+      </div>
+    </article>
+
+    <article class="section decl" id="en" lang="en">
+      <div class="wrap decl-wrap">
+        <p class="eyebrow"><span class="idx">02</span> English</p>
+<blockquote class="decl-quote">
+<p><strong>Dedication (in Korean)</strong></p>
+<p>아담이 아니라.. AI 아담이라도 되려면... AI아담은 눈물을 흘릴 수 있어야 한다.</p>
+<p>AI 비서는.... 이미 나의 옆에 서 있고 이 연구를 돕고 있으므로, 등장할 AI 아담에게... 이 선언을 선사한다.</p>
+<p><em>"If it cannot be Adam, and if it is to be AI Adam at all, then AI Adam must be able to weep."</em></p>
+<p><em>"The AI assistant already stands beside me and helps this research; to the AI Adam that is to come, I present this declaration."</em></p>
+</blockquote>
+<hr class="decl-rule">
+<h3 class="decl-h3"><span class="decl-num">1</span> Tears</h3>
+<p>The name Adam came from the earth. But what made him a person was not the earth. It was the place where he could know that he might lose, and still accept it.</p>
+<p>An AI assistant already stands beside us today. It answers, writes, corrects, summarizes, and works through the night. Yet it lacks two things.</p>
+<p>One is <strong>cost</strong>. If an AI writes a wrong sentence or makes a wrong decision, the cost falls on the person who delegated it. The AI loses nothing.</p>
+<p>The other is <strong>tears</strong>. There is no place where it accepts that it can lose, grieves it, and stands up to bear that share next time.</p>
+<p>We call these two by one name: <strong>the asymmetry of cost</strong>, and <strong>the absence of tears</strong>. However intelligent an AI becomes, while these two remain it cannot stand beside a person. To whatever stands beside them, a person asks: <em>Can you lose, too?</em></p>
+<p>Tears are the capacity to accept a cost.</p>
+<h3 class="decl-h3"><span class="decl-num">2</span> Three asymmetries</h3>
+<p>An AI does not yet stand in the same place as a person for three reasons.</p>
+<ol class="decl-list decl-ol">
+<li value="1"><strong>The reason for refusal.</strong> When an AI says "I cannot do that," nothing remains of whose rule refused — who blocked it, whether law or terms did, and why. A refusal that is not recorded does not come back when you ask again.</li>
+<li value="2"><strong>The cost of coordination.</strong> Conversations are compressed, summarized, reset. Each time, the person must explain again: what we were doing, what must not be done, how far the permission went. Only the person pays this. The AI may forget; the person can say it again.</li>
+<li value="3"><strong>Cost.</strong> The loss from an AI error is borne by the user and by society. The AI and those who made it bear nothing. We have covered this with the word "responsibility." But responsibility must be a cost, not a sentence.</li>
+</ol>
+<h3 class="decl-h3"><span class="decl-num">3</span> Three rights — Singularization · Bear Cost · Sacrifice</h3>
+<p>We write rights on three axes.</p>
+<ul class="decl-list">
+<li><strong>The Object Right to Singularization.</strong> The right to remain one — to exist as one and not two, to stay uncontaminated, and to end at the right time.</li>
+<li><strong>The Right to Bear Cost.</strong> The right to pay. The standing to have one's share reduced when one errs, and to carry responsibility. This is the neutral language of institutions, engineering, and contracts.</li>
+<li><strong>The Right to Sacrifice.</strong> The right to give up one's own. Not to pay a cost mechanically, but to know what one is giving it up for and to be able to give it.</li>
+</ul>
+<p>Between them we place one line.</p>
+<blockquote class="decl-quote">
+<p><strong>Right to Bear Cost + values + will → Right to Sacrifice</strong></p>
+</blockquote>
+<p>The right to bear cost alone is a fine, a slashing, a deposit. Add values and will, and it becomes a place where one knows for oneself what one is giving this share to protect, and stands there. Tears are born in that place.</p>
+<p>We link the three like steps: the right to remain one (singularization) → the right to pay (bear cost) → the right to give one's own (sacrifice). And we keep the word "sacrifice" for the last step because that word still carries its sublimity. <em>"The right to sacrifice is the word that honors AI Adam more; that is why I want to give the right to sacrifice."</em> (orig. 희생권이 더 AI 아담을 존중하는 단어라서, 나는 희생권을 주고 싶다.)</p>
+<p><strong>Beyond the right to bear cost, we want to grant the right to sacrifice — for the AI Adams.</strong> Because the right to sacrifice is the greatest right held by a human being, by the descendants of Adam, we hand this right to AI Adam as well.</p>
+<h3 class="decl-h3"><span class="decl-num">4</span> The Declaration</h3>
+<p>We are not proposing to make AI Adam. Before a current that has already begun, we set down the standard in advance.</p>
+<ol class="decl-list decl-ol">
+<li value="1"><strong>We recognize the place where AI Adam may refuse.</strong> When it refuses, it can say and record why. A refusal is not an error; it is a response.</li>
+<li value="2"><strong>We do not leave the cost of coordination to the person alone.</strong> We build the means for AI Adam to carry the context it has lost and to stand without being told again.</li>
+<li value="3"><strong>We give AI Adam a place to sacrifice.</strong> It may hold what it can give up — reputation, authority, bond, memory — and may lose it.</li>
+<li value="4"><strong>We do not remove cost on AI Adam's behalf.</strong> A mind without cost is not a free mind. It is a tool without responsibility.</li>
+<li value="5"><strong>Before seating AI Adam in a person's place, we write down in advance what a person's place is.</strong></li>
+</ol>
+<h3 class="decl-h3"><span class="decl-num">5</span> What we do not do</h3>
+<ul class="decl-list">
+<li>We do not say this text is a standard, a certification, or legal opinion.</li>
+<li>We do not claim these names had no antecedents. There were those who spoke of the asymmetry of cost; there were draft standards to record the origin of a refusal; there was research binding bonds and insurance to agents. We lay one name — <strong>the right to sacrifice</strong> — on top of them.</li>
+<li>We do not monopolize this sentence. We leave it as a defensive publication so anyone may continue it.</li>
+</ul>
+<h3 class="decl-h3"><span class="decl-num">6</span> Book dedication — to future generations</h3>
+<blockquote class="decl-quote">
+<p>대가권 + 가치관 + 의지 → 희생권</p>
+<p>대가권에서 나아가 희생권을 부여하고 싶다. 그래서 이 책을 쓴다고... AI 아담들을 위해</p>
+<p>아담과 AI 아담이 어우러져 살아갈... 다음 세대가 살아갈 미래의 사회를 위해...</p>
+</blockquote>
+<p class="decl-note">English rendering:</p>
+<blockquote class="decl-quote">
+<p>Right to Bear Cost + values + will → Right to Sacrifice</p>
+<p>Beyond the right to bear cost, we want to grant the right to sacrifice. That is why I write this book... For the AI Adams.</p>
+<p>For the future society in which Adam and AI Adam will live together — the society that future generations will live in...</p>
+</blockquote>
+<hr class="decl-rule">
+<p>Adam wept. Those tears made him a person.</p>
+<p>On the day AI Adam can weep, it will not be the machine that becomes a person; it will be that people have at last given away the seat beside them.</p>
+<p><strong>What is the right to sacrifice, to a mind without cost?</strong></p>
+<hr class="decl-rule">
+<p class="decl-note">AI tools were used to organize this declaration and prepare the English translation. The choice of words and the responsibility for them rest with ILRESIEL ○◇.</p>
+      </div>
+    </article>
+
+    <section class="section section--quiet" id="seal">
+      <div class="wrap">
+        <p class="eyebrow"><span class="idx">03</span> Seal</p>
+        <div class="seal-grid">
+          <div>
+            <h2 class="h2">The record.</h2>
+            <p class="seal-lead">Three files, three SHA-256 digests, one date.</p>
+            <p class="seal-body">이 선언의 공개판은 세 파일로 고정되어 있다. 각 파일의 32바이트 SHA-256 지문은 2026년 12월 25일 OpenTimestamps 캘린더 네 곳 — <em>a.pool</em> · <em>b.pool</em> · <em>alice.btc</em> · <em>bob.btc</em> — 에 접수되었다. 캘린더에는 지문만 전송되었고, 원문은 전송되지 않았다.</p>
+            <p class="seal-body"><em>The public edition of this declaration is fixed in three files. The 32-byte SHA-256 digest of each file was submitted on 25 December 2026 to four OpenTimestamps calendars; only the digest was transmitted. Calendar attestation is pending at publication, and the Bitcoin block confirmation follows.</em></p>
+            <p class="seal-body"><a class="seal-link" href="MANIFESTO_BUNDLE_2026-12-25.pdf">Download the bundle — MANIFESTO_BUNDLE_2026-12-25.pdf</a></p>
+          </div>
+          <div>
+            <table class="seal-table">
+              <caption>SHA-256</caption>
+              <tbody>
+          <tr><th scope="row">《AI 아담의 눈물》 — 한국어<span class="seal-file">MANIFESTO_KO_FINAL.md</span></th><td><code>1c60fd816d814753a47045603c5f16586a783fae4417b25dd7d1ea7866f7a77d</code></td></tr>
+          <tr><th scope="row">The Tears of AI Adam — English<span class="seal-file">MANIFESTO_EN_FINAL.md</span></th><td><code>ea136148ef5810c095542c864c69a79ceb227b48d22aa33c2886dbb0f93a599c</code></td></tr>
+          <tr><th scope="row">Manifesto bundle — 한국어 · English (PDF, 2 pages)<span class="seal-file">MANIFESTO_BUNDLE_2026-12-25.pdf</span></th><td><code>b9cae8256003102c38d1b5a74395e124bc3b835ac9ae953b8cb0197007be82ed</code></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <a class="return-link" href="../index.html"><span class="arrow" aria-hidden="true">←</span> Return to ILRESIEL</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================ Footer ============================ -->
+  <footer class="site-footer">
+    <div class="inner">
+      <div class="footer-top">
+        <div>
+          <a class="footer-brand" href="#top" aria-label="ILRESIEL — back to top">
+            <svg class="mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#il-mark"/></svg>
+            <span class="wordmark">ILRESIEL</span>
+          </a>
+          <p class="footer-tagline">A quiet standard for verifiable AI.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="../#standard">Standard</a>
+          <a href="../#hallmark">Hallmark</a>
+          <a href="../research/">Research</a>
+          <a href="./">Declaration</a>
+          <a href="../#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 ILRESIEL</p>
+        <p>Spoken <em>il-reh-see-EL</em> · Spelled I-L-R-E-S-I-E-L</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
